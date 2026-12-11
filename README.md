@@ -32,6 +32,7 @@ Live TV, movies and series from your own provider, with a TV-style interface you
 - **Live TV with a TV guide.** Channel list with live preview, a full schedule for every channel and quick zapping by channel number.
 - **Movies and series.** Posters, IMDb ratings, genres and descriptions, sorted by recent, A–Z, rating or year.
 - **Continue watching.** Pick up any movie or episode where you left off.
+- **Syncs with [Movexa](https://movexa.matechcorp.net/).** What you watch is marked as watched in your Movexa history automatically ([how it works](#movexa)).
 - **Plays almost anything.** Audio formats Windows can't decode on its own (AC3, E-AC3, DTS, TrueHD) and HEVC video are converted on the fly, so everything plays with sound.
 - **Subtitles** for movies and episodes.
 - **Made for the couch.** Arrow keys, Enter and Back are all you need; it works with a keyboard or a TV remote.
@@ -73,6 +74,25 @@ Requires Windows 10 or 11 (64-bit).
 ## Updates
 
 You only need to install once. When a new version is out, HurricaneTV shows a notice when it opens: click **Update and restart** and you're done. What changed in each version is listed under [Releases](https://github.com/bro0ks12/HurricaneTV/releases).
+
+## Movexa
+
+[Movexa](https://movexa.matechcorp.net/) is a free app for tracking the series and movies you watch. Connect HurricaneTV to your Movexa account and every movie and episode you watch is added to your Movexa history on its own, so it stays in step with your other apps.
+
+**Connect**
+
+1. In HurricaneTV, open **Settings → Movexa** and click **Connect**.
+2. Scan the QR code with your phone, or open **movexa.matechcorp.net/link** and enter the code shown.
+3. Confirm on Movexa. HurricaneTV shows **Connected to Movexa as *your name***.
+
+**How it works**
+
+- A movie or episode counts as watched once you've seen 90% of it.
+- Each HurricaneTV profile connects to its own Movexa account, so everyone at home keeps their own history.
+- No internet? Watched titles are queued and sent the next time the app opens, or straight away with **Sync now**.
+- Only your watched titles are sent to Movexa, not your provider's login details or channel list. The Movexa connection is not included in exported backups.
+
+**Disconnect** in HurricaneTV (**Settings → Movexa → Disconnect**) or on the Movexa website (**Settings → Devices**). Deleting a profile also disconnects it.
 
 ## Keyboard shortcuts
 
